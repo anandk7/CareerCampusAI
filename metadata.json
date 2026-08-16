@@ -1,0 +1,6 @@
+{
+  "name": "CareerCompass AI",
+  "description": "AI-powered career-readiness platform providing job matches, resume review, mock interviews, and 7-day readiness plans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
